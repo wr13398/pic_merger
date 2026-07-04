@@ -1,7 +1,5 @@
 buildscript {
     repositories {
-        maven { url 'https://maven.aliyun.com/repository/google' }
-        maven { url 'https://maven.aliyun.com/repository/public' }
         google()
         mavenCentral()
     }
@@ -13,8 +11,6 @@ buildscript {
 
 allprojects {
     repositories {
-        maven { url 'https://maven.aliyun.com/repository/google' }
-        maven { url 'https://maven.aliyun.com/repository/public' }
         google()
         mavenCentral()
     }
@@ -23,7 +19,6 @@ allprojects {
 subprojects {
     project.configurations.all {
         resolutionStrategy {
-            // 强制所有子项目使用 7.4.2，避免依赖 7.2.1
             force 'com.android.tools.build:gradle:7.4.2'
         }
     }
